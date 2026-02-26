@@ -59,6 +59,7 @@ services:
 
   mastodon-main-web:
     container_name: mastodon_main_web
+    build: .
     image: ghcr.io/mastodon/mastodon:latest
     restart: always
     env_file: .env.production
@@ -104,6 +105,7 @@ services:
 
   mastodon-main-sidekiq:
     container_name: mastodon_main_sidekiq
+    build: .
     image: ghcr.io/mastodon/mastodon:latest
     restart: always
     env_file: .env.production
