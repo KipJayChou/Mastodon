@@ -1,8 +1,0 @@
-services:
-  mastodon-main-web:
-    build: .
-    image: mastodon-main-custom:latest
-
-  mastodon-main-sidekiq:
-    build: .
-    image: mastodon-main-custom:latest
